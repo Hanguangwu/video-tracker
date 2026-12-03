@@ -1,14 +1,17 @@
 {
-  "date": "2026-12-02T09:54:15.508950+00:00",
+  "date": "2026-12-03T14:17:03.202540+00:00",
   "dry_run": false,
   "sources": [
     {
       "group": "文昭 Wen Zhao 频道",
       "url": "https://www.youtube.com/@wenzhaoofficial/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [],
+      "skipped": {
+        "bz5zbvVNBi8": "needs_auth"
+      }
     },
     {
       "group": "零度解说 频道",
@@ -18,7 +21,7 @@
       "saved": [],
       "no_subtitle": [],
       "skipped": {
-        "nPBJCDa0pms": "needs_auth"
+        "wG3glmFVzC4": "needs_auth"
       }
     },
     {
@@ -29,7 +32,7 @@
       "saved": [],
       "no_subtitle": [],
       "skipped": {
-        "G06oFEameII": "needs_auth"
+        "Apx3RaAh78Q": "needs_auth"
       }
     },
     {
@@ -40,19 +43,16 @@
       "saved": [],
       "no_subtitle": [],
       "skipped": {
-        "8DKA9apdH7M": "needs_auth"
+        "01HqGR_-S_c": "needs_auth"
       }
     },
     {
       "group": "文昭思绪飞扬 频道",
       "url": "https://www.youtube.com/@wenzhaostudio/videos",
       "kind": "channel",
-      "new": 1,
+      "new": 0,
       "saved": [],
-      "no_subtitle": [],
-      "skipped": {
-        "sGDX1wvzH7Q": "members_only"
-      }
+      "no_subtitle": []
     }
   ],
   "new_videos": 0,
