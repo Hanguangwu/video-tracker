@@ -418,3 +418,8 @@ bz5zbvVNBi8	needs_auth
 wG3glmFVzC4	needs_auth
 Apx3RaAh78Q	needs_auth
 01HqGR_-S_c	needs_auth
+eAEB2OUQ4LE	members_only
+8W4-0GBtxkc	needs_auth
+_8rR2y24hNo	needs_auth
+t2Wmn84jbWw	needs_auth
+x2geCyl2vlg	needs_auth
