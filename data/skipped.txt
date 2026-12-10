@@ -434,3 +434,6 @@ AXBH7VopTHA	needs_auth
 1nsJsCeSpOc	needs_auth
 ur7J00C3VVc	needs_auth
 KN3kPwBcel8	members_only
+7QIkyaL-ln8	needs_auth
+YFmoFEioD0U	needs_auth
+teuA04kyXOw	needs_auth
