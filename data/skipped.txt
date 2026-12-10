@@ -437,3 +437,5 @@ KN3kPwBcel8	members_only
 7QIkyaL-ln8	needs_auth
 YFmoFEioD0U	needs_auth
 teuA04kyXOw	needs_auth
+f9JbSIvETvs	needs_auth
+xugTBj26eq8	needs_auth
