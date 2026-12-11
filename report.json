@@ -1,22 +1,28 @@
 {
-  "date": "2026-12-10T21:44:17.908719+00:00",
+  "date": "2026-12-11T13:02:39.847912+00:00",
   "dry_run": false,
   "sources": [
     {
       "group": "文昭 Wen Zhao 频道",
       "url": "https://www.youtube.com/@wenzhaoofficial/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [],
+      "skipped": {
+        "W_xtx1e4bDM": "needs_auth"
+      }
     },
     {
       "group": "零度解说 频道",
       "url": "https://www.youtube.com/@lingdujieshuo/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [],
+      "skipped": {
+        "kHInWxjK2Pc": "needs_auth"
+      }
     },
     {
       "group": "政经最前线 频道",
@@ -26,7 +32,7 @@
       "saved": [],
       "no_subtitle": [],
       "skipped": {
-        "f9JbSIvETvs": "needs_auth"
+        "lJ4758uyHpQ": "needs_auth"
       }
     },
     {
@@ -37,16 +43,19 @@
       "saved": [],
       "no_subtitle": [],
       "skipped": {
-        "xugTBj26eq8": "needs_auth"
+        "sOldOu_sU-c": "needs_auth"
       }
     },
     {
       "group": "文昭思绪飞扬 频道",
       "url": "https://www.youtube.com/@wenzhaostudio/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [],
+      "skipped": {
+        "wcusWcIXAUQ": "needs_auth"
+      }
     }
   ],
   "new_videos": 0,
