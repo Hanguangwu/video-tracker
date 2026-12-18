@@ -1,14 +1,17 @@
 {
-  "date": "2026-12-17T21:40:52.574844+00:00",
+  "date": "2026-12-18T03:30:27.581492+00:00",
   "dry_run": false,
   "sources": [
     {
       "group": "文昭 Wen Zhao 频道",
       "url": "https://www.youtube.com/@wenzhaoofficial/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [],
+      "skipped": {
+        "JkBg50SU8j4": "members_only"
+      }
     },
     {
       "group": "零度解说 频道",
@@ -38,9 +41,12 @@
       "group": "文昭思绪飞扬 频道",
       "url": "https://www.youtube.com/@wenzhaostudio/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [],
+      "skipped": {
+        "3udR4Vg9mDE": "needs_auth"
+      }
     }
   ],
   "new_videos": 0,
