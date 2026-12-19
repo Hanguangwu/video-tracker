@@ -1,14 +1,18 @@
 {
-  "date": "2026-12-18T21:29:30.197776+00:00",
+  "date": "2026-12-19T03:24:55.374591+00:00",
   "dry_run": false,
   "sources": [
     {
       "group": "文昭 Wen Zhao 频道",
       "url": "https://www.youtube.com/@wenzhaoofficial/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 2,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [],
+      "skipped": {
+        "DxKfwGn9KpU": "needs_auth",
+        "i80A7ayOn4Y": "members_only"
+      }
     },
     {
       "group": "零度解说 频道",
@@ -22,9 +26,12 @@
       "group": "政经最前线 频道",
       "url": "https://www.youtube.com/@democratictaiwanchannel/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [],
+      "skipped": {
+        "KJRO_tBe5Xw": "needs_auth"
+      }
     },
     {
       "group": "江峰时刻 频道",
