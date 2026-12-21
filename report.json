@@ -1,17 +1,14 @@
 {
-  "date": "2026-12-21T03:27:13.603591+00:00",
+  "date": "2026-12-21T13:56:36.374963+00:00",
   "dry_run": false,
   "sources": [
     {
       "group": "文昭 Wen Zhao 频道",
       "url": "https://www.youtube.com/@wenzhaoofficial/videos",
       "kind": "channel",
-      "new": 1,
+      "new": 0,
       "saved": [],
-      "no_subtitle": [],
-      "skipped": {
-        "kJf-u5gSNeM": "members_only"
-      }
+      "no_subtitle": []
     },
     {
       "group": "零度解说 频道",
