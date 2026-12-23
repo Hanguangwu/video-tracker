@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22T22:41:11.930916+00:00",
+  "date": "2026-12-23T04:18:22.487519+00:00",
   "dry_run": false,
   "sources": [
     {
@@ -30,17 +30,23 @@
       "group": "江峰时刻 频道",
       "url": "https://www.youtube.com/@JiangFengTimes/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [],
+      "skipped": {
+        "3PFPTYACxJo": "needs_auth"
+      }
     },
     {
       "group": "文昭思绪飞扬 频道",
       "url": "https://www.youtube.com/@wenzhaostudio/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [],
+      "skipped": {
+        "G0sVciuIF5o": "members_only"
+      }
     }
   ],
   "new_videos": 0,
