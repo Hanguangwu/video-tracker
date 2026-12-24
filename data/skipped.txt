@@ -476,3 +476,5 @@ RjYnfLAHGb8	needs_auth
 3PFPTYACxJo	needs_auth
 G0sVciuIF5o	members_only
 XTwJGUUDZK0	needs_auth
+NgB7bsWPtzI	needs_auth
+Yu3FsNVeaJE	needs_auth
