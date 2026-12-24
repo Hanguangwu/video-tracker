@@ -478,3 +478,5 @@ G0sVciuIF5o	members_only
 XTwJGUUDZK0	needs_auth
 NgB7bsWPtzI	needs_auth
 Yu3FsNVeaJE	needs_auth
+ypnovfFX_As	needs_auth
+2ZcuyMYnB2k	needs_auth
