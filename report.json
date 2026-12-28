@@ -1,25 +1,24 @@
 {
-  "date": "2026-12-27T21:45:46.034661+00:00",
+  "date": "2026-12-28T04:08:56.267533+00:00",
   "dry_run": false,
   "sources": [
     {
       "group": "文昭 Wen Zhao 频道",
       "url": "https://www.youtube.com/@wenzhaoofficial/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [
+        "5pLbnk5wpI0"
+      ]
     },
     {
       "group": "零度解说 频道",
       "url": "https://www.youtube.com/@lingdujieshuo/videos",
       "kind": "channel",
-      "new": 1,
+      "new": 0,
       "saved": [],
-      "no_subtitle": [],
-      "skipped": {
-        "5hf04rCNOO0": "needs_auth"
-      }
+      "no_subtitle": []
     },
     {
       "group": "政经最前线 频道",
@@ -33,9 +32,11 @@
       "group": "江峰时刻 频道",
       "url": "https://www.youtube.com/@JiangFengTimes/videos",
       "kind": "channel",
-      "new": 0,
+      "new": 1,
       "saved": [],
-      "no_subtitle": []
+      "no_subtitle": [
+        "9mFCozM2lFc"
+      ]
     },
     {
       "group": "文昭思绪飞扬 频道",
@@ -46,6 +47,9 @@
       "no_subtitle": []
     }
   ],
-  "new_videos": 0,
-  "new_ids": []
+  "new_videos": 2,
+  "new_ids": [
+    "5pLbnk5wpI0",
+    "9mFCozM2lFc"
+  ]
 }
