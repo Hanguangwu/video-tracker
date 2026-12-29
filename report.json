@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29T14:21:17.368324+00:00",
+  "date": "2026-12-29T22:59:01.229391+00:00",
   "dry_run": false,
   "sources": [
     {
@@ -30,12 +30,9 @@
       "group": "江峰时刻 频道",
       "url": "https://www.youtube.com/@JiangFengTimes/videos",
       "kind": "channel",
-      "new": 1,
+      "new": 0,
       "saved": [],
-      "no_subtitle": [],
-      "skipped": {
-        "OBx7l86JcI4": "needs_auth"
-      }
+      "no_subtitle": []
     },
     {
       "group": "文昭思绪飞扬 频道",
