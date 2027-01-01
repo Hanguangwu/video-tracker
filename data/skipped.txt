@@ -497,3 +497,6 @@ c5w1bNzCNKg	needs_auth
 yyrcQ87TCWk	needs_auth
 rHAKVEJsdNc	needs_auth
 dFsBajJ__Uo	needs_auth
+GKsS-0D5Bns	members_only
+-j76xBp3nVY	needs_auth
+7O8mqOBiJ84	members_only
